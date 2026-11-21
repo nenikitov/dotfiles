@@ -61,8 +61,6 @@
 
 ### Navigation
 
-- [`nvim-spider`](https://github.com/chrisgrieser/nvim-spider)
-- [`mini.jump`](https://github.com/nvim-mini/mini.jump)
 - [`tabout.nvim`](https://github.com/abecodes/tabout.nvim)
 - [`nvim-tree-pairs`](https://github.com/yorickpeterse/nvim-tree-pairs) \
   alternatives?

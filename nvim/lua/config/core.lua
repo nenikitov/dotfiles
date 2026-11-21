@@ -70,6 +70,10 @@ shared.keys.code
     :k('e', 'Show diagnostic')
     :bind('n', function() vim.diagnostic.open_float() end)
     :set()
+shared.keys.code
+    :k('E', 'Show workspace diagnostics')
+    :bind('n', shared.plugins.handlers.show_workspace_diagnostics:bind())
+    :set()
 shared.keys.code:k('o', 'Show hover'):bind('n', function() vim.lsp.buf.hover() end):set()
 shared.keys.code
     :k('O', 'Show signature')

@@ -68,6 +68,7 @@ return {
         handlers.show_definitions:set('snacks', picker('lsp_definitions'))
         handlers.show_declarations:set('snacks', picker('lsp_declarations'))
         handlers.show_workspace_symbols:set('snacks', picker('lsp_workspace_symbols'))
+        handlers.show_workspace_diagnostics:set('snacks', picker('diagnostics'))
 
         local defaults = require('snacks.picker.config.defaults').defaults
 

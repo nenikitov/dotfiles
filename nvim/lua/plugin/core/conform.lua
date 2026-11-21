@@ -29,9 +29,7 @@ return {
 
         ---@type conform.setupOpts
         return {
-            formatters_by_ft = vim.tbl_deep_extend('force', {
-                ['*'] = { 'trim_whitespace', 'trim_newlines', 'injected' },
-            }, formatters.by_ft),
+            formatters_by_ft = formatters.by_ft,
             formatters = formatters.configs,
         }
     end,

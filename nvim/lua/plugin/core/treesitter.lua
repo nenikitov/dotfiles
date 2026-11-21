@@ -8,26 +8,11 @@ return {
     'nvim-treesitter/nvim-treesitter',
     branch = 'main',
     lazy = false,
-    opts = {
-        parsers = {
-            -- Recommended to be always installed
-            'vim',
-            'vimdoc',
-            'query',
-            'markdown',
-            'markdown_inline',
-            -- Injected into many other languages
-            'comment',
-            'diff',
-            'regex',
-        },
-    },
     build = ':TSUpdate',
-    config = function(_, opts)
+    config = function()
         local treesitter = require('nvim-treesitter')
 
-        local parsers =
-            vim.list_extend(vim.deepcopy(opts.parsers), shared.target.collect('parsers'))
+        local parsers = shared.target.collect('parsers')
         local disable_highlight = shared.target.collect('treesitter').disable_highlight or {}
 
         -- Install packages
