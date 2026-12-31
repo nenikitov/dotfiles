@@ -16,8 +16,8 @@
 
         # TODO: Is there a way to not hardcode home path?
         fileSystems."/home/nenikitov/Shared" = {
-          device = "/dev/disk/by-label/MyFiles_New";
-          options = ["rw" "uid=1000"];
+          device = "/dev/disk/by-label/shared_ext";
+          options = ["defaults"];
           fsType = "auto";
         };
 
