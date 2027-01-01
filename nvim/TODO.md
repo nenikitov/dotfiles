@@ -45,7 +45,6 @@
 - [`img-clip.nvim`](https://github.com/HakonHarnes/img-clip.nvim)
 - [`treesitter-endwise.nvim`](https://github.com/brianhuster/treesitter-endwise.nvim)
 - [`neogen`](https://github.com/danymat/neogen)
-- [`dial.nvim`](https://github.com/monaqa/dial.nvim)
 - [`mini.ai`](https://github.com/nvim-mini/mini.ai)
 - [`mini.align`](https://github.com/nvim-mini/mini.align)
 - [`mini.splitjoin`](https://github.com/nvim-mini/mini.splitjoin)

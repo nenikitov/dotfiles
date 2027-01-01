@@ -168,14 +168,22 @@ return {
                         function(item)
                             return {
                                 icon = item.icon,
-                                key = key_label(item[1]:lhs()),
-                                desc = item[1]:desc(),
+                                key = item[1] and key_label(item[1]:lhs()),
+                                desc = item[1] and item[1]:desc() or item.desc,
                             }
                         end,
                         {
                             {
                                 shared.keys.buffer_new,
                                 icon = shared.icons.dashboard.actions.new_file,
+                            },
+                            {
+                                desc = '---',
+                                icon = '',
+                            },
+                            {
+                                shared.keys.find_explorer,
+                                icon = shared.icons.dashboard.actions.find_tree,
                             },
                             {
                                 shared.keys.find_files,
@@ -186,12 +194,20 @@ return {
                                 icon = shared.icons.dashboard.actions.find_text,
                             },
                             {
+                                desc = '---',
+                                icon = '',
+                            },
+                            {
                                 shared.keys.plugin_lazy,
                                 icon = shared.icons.dashboard.actions.lazy,
                             },
                             {
                                 shared.keys.plugin_mason,
                                 icon = shared.icons.dashboard.actions.mason,
+                            },
+                            {
+                                desc = '---',
+                                icon = '',
                             },
                             {
                                 shared.keys.buffer_quit,
