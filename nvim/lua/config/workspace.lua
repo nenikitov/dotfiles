@@ -17,18 +17,6 @@ if vim.fn.argc() == 1 then
 end
 -- #endregion
 
--- #region Reloading
-util.vim.autocmd({ 'FocusGained', 'BufEnter', 'CursorHold', 'TermClose', 'TermLeave' }, {
-    group = util.vim.augroup('ne.config.reload_changed_files'),
-    desc = 'Check if a buffer was changed outside Neovim and reload it',
-    callback = function()
-        if vim.o.buftype ~= 'nofile' then
-            vim.cmd('checktime')
-        end
-    end,
-})
--- #endregion
-
 -- #region Cursor position
 vim.o.shada = vim.o.shada:gsub("'%d+", "'1000")
 util.vim.autocmd({ 'BufRead' }, {

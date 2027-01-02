@@ -97,10 +97,10 @@ util.map
     )
     :set()
 
-util.vim.autocmd({ 'TextYankPost' }, {
+util.vim.autocmd({ 'TextYankPost', 'TextPutPost' }, {
     group = util.vim.augroup('ne.config.yank_highlight'),
     desc = 'Highlight text right after yanking',
-    callback = function() vim.hl.on_yank({ higroup = 'Visual', on_visual = true }) end,
+    callback = function() vim.hl.hl_op({ higroup = 'Visual', on_visual = true }) end,
 })
 -- #endregion
 
